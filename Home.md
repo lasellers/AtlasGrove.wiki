@@ -27,16 +27,16 @@ php bin/console atlasgrove/dbf
 php bin/console atlasgrove/shx
 php bin/console atlasgrove/shp
 
-### php bin/console atlasgrove/status
+    php bin/console atlasgrove/status
 Shows basic settings information.
 
-### php bin/console atlasgrove/download
+    php bin/console atlasgrove/download
 Downloads Tiger/Line data from the US Census FTP site. You must specify the state number to be downloaded. For example:
     php bin/console atlasgrove/download 47
 downloads the data related to Tennessee.
 By default all downloaded data is stored out of project/public (and out of vagrant/git/auto-backup paths) one directory above the project down in the cache folder, though there are parameter settings to have it show up in /var/cache. 
 
-### php bin/console atlasgrove/cache
+    php bin/console atlasgrove/cache
 Runs through all downloaded Tiger/Line data and generates a simple intermediate data output file that is used for actual rendering.
 
     php bin/console atlasgrove/cache --all
@@ -54,7 +54,7 @@ Other options are:
     php bin/console atlasgrove/cache --states
     php bin/console atlasgrove/cache --counties
 
-### php bin/console atlasgrove/render
+    php bin/console atlasgrove/render
 Actually renders data. There are several options here.
     php bin/console atlasgrove/render --all --8k
 This for instance, renders all the regions of interest (state and county bounded regions) at 8k resolution. The current resolutions are --vga, --1080p, --4k, --8k and --16k.
