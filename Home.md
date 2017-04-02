@@ -133,4 +133,4 @@ For detailed version history see git logs.
 * Add multiple color sheet options
 * Create a limited front-end interface with 1) Views options and 2) Map generation options
 * Do more code review looking things to eliminate
-
+* Make the Readme/wiki screenshots JPG
