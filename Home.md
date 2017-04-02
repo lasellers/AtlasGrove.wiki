@@ -134,7 +134,7 @@ For detailed version history see git logs.
 * Create a limited front-end interface with 1) Views options and 2) Map generation options
 * Do more code review looking things to eliminate
 * Make the Readme/wiki screenshots JPG
-* Add the US shape maps to the mix as 0 and add layer toggle for it
+* Add the US shape map to the mix as 0 and add layer toggle for it
 * Add layer toggle for country lines
 * Add layer toggle for US
 
