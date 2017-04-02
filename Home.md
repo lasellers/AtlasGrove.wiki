@@ -128,9 +128,13 @@ For detailed version history see git logs.
 * Make "rendered by" text more flexible.
 * Add text sizing options
 * Add "tiles" export option -- To render series of n tiles and n zoom layers
-* Add to the state + region select a zipcode select
+* Add to the state + region select a Zipcode select
 * Add black/white color option
 * Add multiple color sheet options
 * Create a limited front-end interface with 1) Views options and 2) Map generation options
 * Do more code review looking things to eliminate
 * Make the Readme/wiki screenshots JPG
+* Add the US shape maps to the mix as 0 and add layer toggle for it
+* Add layer toggle for country lines
+* Add layer toggle for US
+
