@@ -80,7 +80,6 @@ The layers that are rendered can be selected by a csv list such as:
 
     php bin/console atlasgrove:render 47 aspect=Width
 
-    php bin/console atlasgrove:render 47 lod=1
     php bin/console atlasgrove:render 47 region=Clip
     php bin/console atlasgrove:render 47 region=Roi
     php bin/console atlasgrove:render 47 width=999 height=888
@@ -132,3 +131,6 @@ For detailed version history see git logs.
 * Add to the state + region select a zipcode select
 * Add black/white color option
 * Add multiple color sheet options
+* Create a limited front-end interface with 1) Views options and 2) Map generation options
+* Do more code review looking things to eliminate
+
